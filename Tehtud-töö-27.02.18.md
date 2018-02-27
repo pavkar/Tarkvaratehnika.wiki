@@ -4,7 +4,7 @@
 ### Pavel
 * Algne HTML lehekülg
 ### Heidi
-* Uuritud Facebooki sisselogimine ja tehtud algne demo kood selleks
+* Uuritud Facebooki sisselogimine ja tehtud algne demo kood
 * Seadistatud Andmebaasid
 ### Merlin
 * 
