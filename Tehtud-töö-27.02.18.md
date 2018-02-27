@@ -1,4 +1,18 @@
 ## User Story
+1. Sisselogitud kasutaja saab toiduaineid oma külmkapi sisu loetelusse lisada ja neid sealt kustutada, et saada ülevaade sellest, mis toiduained tal olemas on ning nende abil otsida, mis toite ta olemasolevatest ainetest teha saab. Selle jaoks peab kasutaja külmkapi sisu andmebaasidesse salvestama ja seda peab saama muuta.
+
+ - frontend külmkapi jaoks, ainete lisamise/kustutamise jaoks. Tegeleb Pavel, tähtaeg 5. märts. Maht 3h
+ - backend (andmebaasiga ühendamine). Tegeleb Merlin, tähtaeg 4. märts. Maht 2h.
+
+2. Sisselogimata kasutaja saab otsida retsepte, kirjutades otsingusse toiduaineid, mida retseptid sisaldavad, et leida retsepte selle alusel, mis toiduained tal kodus olemas on. Selle jaoks peavad andmebaasides olema retseptid koos nende koostisosadega, mille järgi neid otsida ning kuvada saab.
+Ülesanded:
+ - frontend - otsing, tulemuste kuvamine. Tegeleb Pavel, tähtaeg 5. märts. Maht 2h.
+ - backend - andmebaasi otsing. Tegeleb Heidi, tähtaeg 4. märts. Maht 3h.
+
+
+3. Sisselogitud kasutaja saab lisada uusi retsepte, et oma retsepte teistega jagada ning lisada lehele sealt siiani puuduvaid retsepte, mida ta soovib, et otsing talle pakuks. Lehel peab olema struktureeritud lahtrid retseptide lisamiseks, et õige info õigetesse lahtritesse andmebaasis sisestada.
+ - frontend - retsepti lisamine, struktureeritud lahtrid. Tegeleb Merlin, tähtaeg 5. märts. Maht 3h.
+ - backend - andmebaasi retsepti lisamine. Tegeleb Heidi, tähtaeg 4. märts. Maht 2h.
 
 ## Tiimiliikmete tehtud töö
 ### Pavel
