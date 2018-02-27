@@ -7,7 +7,7 @@
 * Uuritud Facebooki sisselogimine ja tehtud algne demo kood
 * Seadistatud Andmebaasid
 ### Merlin
-* 
+* Pani projekti plaani kokku ja kirjutas kasutajalood
 
 ## Probleemid
 Projekti tegemine läheb aeglaselt. 
