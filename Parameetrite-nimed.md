@@ -1,7 +1,7 @@
 ## Recipe
-1. name
-2. ingredients
-3. instructions
-4. time
-5. size [ehk siis mitmele inimesele]
+1. name (String)
+2. ingredients (List<String>)
+3. instructions (String)
+4. time (String)
+5. size (int) [ehk siis mitmele inimesele]
 
