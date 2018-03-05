@@ -1,7 +1,7 @@
 ## Recipe
-name
-ingredients
-instructions
-time
-size [ehk siis mitmele inimesele]
+1. name
+2. ingredients
+3. instructions
+4. time
+5. size [ehk siis mitmele inimesele]
 
