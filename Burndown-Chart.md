@@ -1,0 +1,1 @@
+![](https://github.com/pavkar/Tarkvaratehnika/blob/master/burdownchart.PNG)
