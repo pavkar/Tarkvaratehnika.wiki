@@ -2,3 +2,4 @@
 * /external/add - Allrecipes või foodnetworki kaudu retsepti lisamine. Infona tuleb saata ainult url läbi POST-i.
 * /search/name/{name} - {name} asemel on otsitav String. Vastusena saadetakse kõik retseptid, mille nimes see string sisaldub, kujul _{retsepti id number:{instructions:*juhised*, size:*kogus*, name:*nimi*, ingredients:{ingredient1:{amount:*number*, unit:*unit*}, ingredient2:{jne}}, time:*aeg*}, id number:{jne}} _
 * /search/ingredients/{ingredients} - {ingredients} asemel on otsitavad koostisosad JSON kujul {ingredient1:{amount:*number*, unit:*unit*}, ingredient2:{jne}}. Vastusena tuleb samal kujul JSON mis nime otsingu puhulgi.
+* /recipes/all - saad kõik retseptid
